@@ -1095,5 +1095,24 @@
   "inflowZ": -0.497,
   "rvol": 1.0665,
   "volPct": 95.9
+ },
+ {
+  "ts": "2026-12-09T07:42:00.848Z",
+  "date": "2026-12-08",
+  "state": "Neutral",
+  "regime": 0.709,
+  "meme7": 201879475,
+  "meme30": 284704471,
+  "price": 59.16,
+  "aboveMA": false,
+  "ret30": -0.34,
+  "ret7": -0.184,
+  "stable": 13310572787,
+  "stable30": -0.084,
+  "surge": false,
+  "inflow7": 557387773,
+  "inflowZ": 1.68,
+  "rvol": 1.0591,
+  "volPct": 95.6
  }
 ]
